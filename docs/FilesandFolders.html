@@ -10,6 +10,8 @@
 <script src="./pagefind/pagefind-component-ui.js" type="text/javascript"></script>
 <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <link href="https://cdn.jsdelivr.net/gh/sugina-dev/latin-modern-web@1.0.1/style/latinmodern-mono.css" rel="stylesheet"/>
+<link href="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.css" rel="stylesheet"/>
+<script src="https://cdn.datatables.net/v/dt/dt-3.1.5/datatables.min.js"></script>
 <link href="flatweb.css" rel="stylesheet" type="text/css"/>
 <script src="flatweb.js" type="text/javascript"></script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.11.1/highlight.min.js"></script>
@@ -82,18 +84,27 @@ Class</a></span></span><span class="subsectionToc"><span class="number">9.5.1</s
 the Console</a></span></span><span class="subsectionToc"><span class="number">9.5.4</span><span class="title"><a href="UsingParametersinaClass.html#x44-3270009.5.4">Changing using the Launch File</a></span></span><span class="sectionToc"><span class="number">9.6</span><span class="title"><a href="ManagingDependencies.html#x45-3280009.6">Managing Dependencies</a></span></span><span class="sectionToc"><span class="number">9.7</span><span class="title"><a href="CreatinganAction.html#x46-3300009.7">Creating
 an Action</a></span></span><span class="sectionToc"><span class="number">9.8</span><span class="title"><a href="WritinganActionServerandClient.html#x47-3330009.8">Writing an Action Server and Client</a></span></span><span class="sectionToc"><span class="number">9.9</span><span class="title"><a href="WritingaLaunchFile.html#x48-3350009.9">Writing a Launch File</a></span></span>
 <div class="nav-footer"><div class="nav-footer-left"><span class="nav-footer-lecture">D. T. McGuiness, PhD</span>
-<span class="nav-footer-webBook"><b>Last Updated:</b> 24.11.2026, at 13:58.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
+<span class="nav-footer-webBook"><b>Last Updated:</b> 1.12.2026, at 8:30.</span></div></div><p class="nav-comments">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </p></div></nav>
 <article class="chapter">
-<nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="PermissionsandLinks.html">Permissions and Links</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="WorkingwithFilesandFolders.html">Chapter: Working with Files and Folders</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="WorkingwithFilesandFolders.html#FilesandFolders.html">Chapter: Working with Files and Folders</a></span><span class="nav-button">
-<a href="index.html" rel="index" title="Visit Entry Point">
-<i class="fa-solid fa-table-list">
-</i>
-<span class="nav-info">Visit Index Page</span>
-</a></span><span class="nav-button">
+<div class="crosslinks-wrapper"><div class="color-partial"></div><div class="color-half"></div><div class="color-full"></div><nav class="crosslinks-top"> <span class="nav-button"><i class="fa-solid fa-caret-right"></i><a class="nav-link" href="PermissionsandLinks.html">Permissions and Links</a></span><span class="nav-button"><i class="fa-solid fa-caret-left"></i><a class="nav-link" href="WorkingwithFilesandFolders.html">Chapter: Working with Files and Folders</a></span><span class="nav-button"><i class="fa-solid fa-caret-up"></i><a class="nav-link" href="WorkingwithFilesandFolders.html#FilesandFolders.html">Chapter: Working with Files and Folders</a></span><span class="nav-button">
+<span class="nav-side">
+<a href="Index.html" rel="index" title="Visit Entry Point">
+<i class="fa-solid fa-table-list"></i></a>
+</span>
+<span class="nav-full">
+<i class="fa-solid fa-table-list"></i>
+<a class="nav-link">Visit Entry Point</a>
+</span>
+</span><span class="nav-button">
+<span class="nav-side">
 <a href="Index.html" rel="index" title="Visit Material GitHub Repo">
+<i class="fa-brands fa-git-alt"></i></a>
+</span>
+<span class="nav-full">
 <i class="fa-brands fa-git-alt"></i>
-<span class="nav-info">Visit Material GitHub Repo</span>
-</a></span></nav>
+<a class="nav-link">Visit GitHub Repo</a>
+</span>
+</span></nav></div>
 <div class="section-header"><h3 id="header-section-6.1"><span class="number">6.1</span><a class="pdf-icon" href="AutonomousMobileRoboticsLectureBook.pdf#section.6.1"><svg class="bi bi-file-pdf" fill="currentColor" height="20" viewbox="0 0 16 16" width="20" xmlns="http://www.w3.org/2000/svg"><path d="M4 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H4zm0 1h8a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V2a1 1 0 0 1 1-1z"></path><path d="M4.603 12.087a.81.81 0 0 1-.438-.42c-.195-.388-.13-.776.08-1.102.198-.307.526-.568.897-.787a7.68 7.68 0 0 1 1.482-.645 19.701 19.701 0 0 0 1.062-2.227 7.269 7.269 0 0 1-.43-1.295c-.086-.4-.119-.796-.046-1.136.075-.354.274-.672.65-.823.192-.077.4-.12.602-.077a.7.7 0 0 1 .477.365c.088.164.12.356.127.538.007.187-.012.395-.047.614-.084.51-.27 1.134-.52 1.794a10.954 10.954 0 0 0 .98 1.686 5.753 5.753 0 0 1 1.334.05c.364.065.734.195.96.465.12.144.193.32.2.518.007.192-.047.382-.138.563a1.04 1.04 0 0 1-.354.416.856.856 0 0 1-.51.138c-.331-.014-.654-.196-.933-.417a5.716 5.716 0 0 1-.911-.95 11.642 11.642 0 0 0-1.997.406 11.311 11.311 0 0 1-1.021 1.51c-.29.35-.608.655-.926.787a.793.793 0 0 1-.58.029zm1.379-1.901c-.166.076-.32.156-.459.238-.328.194-.541.383-.647.547-.094.145-.096.25-.04.361.01.022.02.036.026.044a.27.27 0 0 0 .035-.012c.137-.056.355-.235.635-.572a8.18 8.18 0 0 0 .45-.606zm1.64-1.33a12.647 12.647 0 0 1 1.01-.193 11.666 11.666 0 0 1-.51-.858 20.741 20.741 0 0 1-.5 1.05zm2.446.45c.15.162.296.3.435.41.24.19.407.253.498.256a.107.107 0 0 0 .07-.015.307.307 0 0 0 .094-.125.436.436 0 0 0 .059-.2.095.095 0 0 0-.026-.063c-.052-.062-.2-.152-.518-.209a3.881 3.881 0 0 0-.612-.053zM8.078 5.8a6.7 6.7 0 0 0 .2-.828c.031-.188.043-.343.038-.465a.613.613 0 0 0-.032-.198.517.517 0 0 0-.145.04c-.087.035-.158.106-.196.283-.04.192-.03.469.046.822.024.111.054.227.09.346z"></path></svg></a><span class="title"> <a id="x23-1530006.1"></a>Files and Folders</span></h3></div>
 <p class="noindent">Both files and folders can be thought as the fundamental unit of data storage when we work with either
 a <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:gui">GUI</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:gui">Graphical User Interface</a></span><span class="acronym-desc"><a class="glossary" href="#glo:gui">Graphical User Interface</a></span></span></span> or <span class="acronym"><span class="acronym-short"><a class="glossary" href="#glo:cli">CLI</a></span><span class="acronym-detail"><span class="acronym-long"><a class="glossary" href="#glo:cli">Command-Line Interface</a></span><span class="acronym-desc"><a class="glossary" href="#glo:cli">A software
@@ -194,7 +205,7 @@ Tutorials. To let Bash know that the space is part of the folder name, not a bre
 type a back slash (\) in front of it. Escaping a character means that it’s treated literally instead of
 having any other special meaning.
 </p><p class="noindent">That works for one character at a time. If we had two spaces in there, we need to escape each space
-character individually. So, again type <code class="verb">cd space Linux\relax \protect \unhbox \voidb@x \special {t4ht@+&amp;{35}x00A0{59}}xTutorial</code>  and press <kbd>Enter</kbd>. Now when we type <code class="verb">pwd</code> , we can see where we
+character individually. So, again type <code class="verb">cd space Linux\ Tutorial</code>  and press <kbd>Enter</kbd>. Now when we type <code class="verb">pwd</code> , we can see where we
 are.
 </p>
 <div class="code-header"><span class="code-language">bash</span></div><div class="code-wrapper"><pre><code class="language-bash"><pre class="fancyvrb" id="fancyvrb44"><a id="x23-153044r98"></a><span style="color:#B03B03;">pwd</span></pre></code></pre></div>
@@ -288,7 +299,7 @@ they might not. The colouration is helpful but it’s not critical to use in <co
 <code class="verb">ls</code> with the dash dash colour equals always option (<code class="verb">--color=always</code> ).  </p></dd></dl>
 <p class="noindent">Let’s go to the file <span class="code-directory"><code class="verb">Linux Tutorials</code></span> and look around. As we have changed the path in our previous
 code, and as long as we are using the same terminal window, our path should still be in <code class="verb">Linux Tutorials</code> . However if it
-is not the case, let’s write <code class="verb">cd Desktop/Linux\relax \protect \unhbox \voidb@x \special {t4ht@+&amp;{35}x00A0{59}}xTutorials/</code> .
+is not the case, let’s write <code class="verb">cd Desktop/Linux\ Tutorials/</code> .
 </p><p class="noindent">Once we are in the directory, write the following:
 </p>
 <div class="code-header"><span class="code-language">bash</span></div><div class="code-wrapper"><pre><code class="language-bash"><pre class="fancyvrb" id="fancyvrb52"><a id="x23-154008r222"></a>ls -l</pre></code></pre></div>
@@ -541,7 +552,7 @@ command.
 <a id="x23-159036r431"></a>-rw-rw-r-- 1 ubuntu ubuntu  592 Nov 18  2020 Poem.txt</pre></code></pre></div>
 <p class="noindent">Let’s clear the screen again. <code class="verb">rm</code>  has some options, too, and one of them makes it act <b>recursively</b>. This
 options allows <code class="verb">rm</code>  to go into a structure of folders and walks through it, performing an action on each
-folder before it moves up the tree. Let’s try to delete the <code class="verb">/J.R.R. Tolkien</code>  folder from our <code class="verb">/Books</code>  folder. If we write <code class="verb">rmdir Books/Fantasy/J.R.R.\relax \protect \unhbox \voidb@x \special {t4ht@+&amp;{35}x00A0{59}}xTolkien</code> , we get
+folder before it moves up the tree. Let’s try to delete the <code class="verb">/J.R.R. Tolkien</code>  folder from our <code class="verb">/Books</code>  folder. If we write <code class="verb">rmdir Books/Fantasy/J.R.R.\ Tolkien</code> , we get
 an error about the directory not being empty.
 </p>
 <div class="code-header"><span class="code-language">bash</span></div><div class="code-wrapper"><pre><code class="language-bash"><pre class="fancyvrb" id="fancyvrb84"><a id="x23-159038r441"></a>rmdir Books/Fantasy/J.R.R.<span style="color:#B03B03;">\ </span>Tolkien</pre></code></pre></div>
@@ -550,7 +561,7 @@ an error about the directory not being empty.
 </p>
 <div class="code-header"><span class="code-language">bash</span></div><div class="code-wrapper"><pre><code class="language-bash"><pre class="fancyvrb" id="fancyvrb86"><a id="x23-159042r451"></a>rm Books/Fantasy/J.R.R.<span style="color:#B03B03;">\ </span>Tolkien</pre></code></pre></div>
 <div class="code-wrapper"><pre><code class="language-text"><pre class="fancyvrb" id="fancyvrb87"><a id="x23-159044r456"></a>rm: cannot remove 'Books/Fantasy/J.R.R. Tolkien': Is a directory</pre></code></pre></div>
-<p class="noindent">So let’s delete this folder by deleting everything inside of it first. To do that, Write <code class="verb">rm -r</code> , for recursion, <code class="verb">Books/Fantasy/J.R.R.\relax \protect \unhbox \voidb@x \special {t4ht@+&amp;{35}x00A0{59}}xTolkien</code> ,
+<p class="noindent">So let’s delete this folder by deleting everything inside of it first. To do that, Write <code class="verb">rm -r</code> , for recursion, <code class="verb">Books/Fantasy/J.R.R.\ Tolkien</code> ,
 and then remove command takes care of everything.
 </p>
 <div class="code-header"><span class="code-language">bash</span></div><div class="code-wrapper"><pre><code class="language-bash"><pre class="fancyvrb" id="fancyvrb88"><a id="x23-159046r461"></a>rm -r Books/Fantasy/J.R.R.<span style="color:#B03B03;">\ </span>Tolkien</pre></code></pre></div>
@@ -812,10 +823,11 @@ work use the <code class="verb">man</code>  command followed by the command you 
 </a></span><span class="nav-button">
 <a href="Index.html" rel="index" title="Index">
 <i class="fa-brands fa-git-alt"></i>
-</a></span></div></nav> </p><div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
-<span class="footer-webBook"><b>Last Updated:</b> 24.11.2026, at 13:58.</span></div></div><div class="author-notes">
+</a></span></div></nav> </p><div class="footer-wrapper"> <div class="footer"> <div class="footer-left"><span class="footer-lecture">D. T. McGuiness, PhD</span>
+<span class="footer-webBook"><b>Last Updated:</b> 1.12.2026, at 8:30.</span></div></div><div class="author-notes">
 <span class="note">Authors Note </span>
 <span class="text">The website you are viewing is auto-generated using lms-WebBook and therefore subject to slight errors in typography and formatting. When in doubt, please consult the LectureBook. </span>
+</div>
 </div>
 </p></p></article>
 <div class="mode-line">
